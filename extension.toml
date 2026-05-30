@@ -1,0 +1,18 @@
+id = "bundt"
+name = "bundt"
+description = "Zero-config TypeScript intelligence for Bun scripts — no tsconfig or bun install required."
+version = "0.1.0"
+schema_version = 1
+authors = ["Scott LeBaron <scott.g.lebaron@gmail.com>"]
+repository = "https://github.com/sleb/zed-bundt"
+
+[language_servers.bundt]
+name = "bundt"
+languages = ["TypeScript", "TSX", "JavaScript", "JSX"]
+
+# Map Zed language names to LSP languageId values expected by typescript-language-server.
+[language_servers.bundt.language_ids]
+"TypeScript" = "typescript"
+"TSX" = "typescriptreact"
+"JavaScript" = "javascript"
+"JSX" = "javascriptreact"
